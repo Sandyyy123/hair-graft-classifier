@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/
+retrain/
+outputs/
+.DS_Store
+venv/
+.venv/
